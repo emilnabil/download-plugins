@@ -1,4 +1,3 @@
-
 #!/bin/sh
 
 TMPPATH="/tmp/EmilPanelPro"
@@ -134,6 +133,49 @@ detect_enigma_python() {
     return 1
 }
 
+install_package() {
+    pkg="$1"
+
+    [ -n "$pkg" ] || return 0
+
+    echo "Checking: $pkg"
+
+    installed=0
+
+    if [ "$OSTYPE" = "DreamOS" ]; then
+        if dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null | grep -q "install ok installed"; then
+            installed=1
+        fi
+    else
+        if opkg status "$pkg" 2>/dev/null | grep -q "^Status:.*installed"; then
+            installed=1
+        fi
+    fi
+
+    if [ "$installed" -eq 1 ]; then
+        echo "Already installed: $pkg"
+        return 0
+    fi
+
+    echo "Installing: $pkg"
+
+    if [ "$INSTALLER" = "apt-get" ]; then
+        apt-get install -y "$pkg" >/dev/null 2>&1
+    else
+        opkg install "$pkg" >/dev/null 2>&1
+    fi
+
+    result=$?
+
+    if [ "$result" -eq 0 ]; then
+        echo "Installed: $pkg"
+    else
+        echo "Warning: Could not install $pkg"
+    fi
+
+    return 0
+}
+
 echo "Checking Enigma2 Python environment..."
 
 if ! detect_enigma_python; then
@@ -152,7 +194,7 @@ echo "Checking download tools..."
 if ! command -v wget >/dev/null 2>&1; then
     echo "wget not found, trying to install..."
 
-    if [ "$INSTALLER" = "DreamOS" ]; then
+    if [ "$INSTALLER" = "apt-get" ]; then
         apt-get update >/dev/null 2>&1
         apt-get install -y wget >/dev/null 2>&1
     else
@@ -164,6 +206,58 @@ fi
 if ! command -v wget >/dev/null 2>&1 && ! command -v curl >/dev/null 2>&1; then
     echo "ERROR: Neither wget nor curl is available!"
     exit 1
+fi
+
+echo "Updating package lists..."
+
+if [ "$INSTALLER" = "apt-get" ]; then
+    apt-get update >/dev/null 2>&1 || true
+else
+    opkg update >/dev/null 2>&1 || true
+fi
+
+echo "Package lists updated"
+
+echo "Installing system dependencies..."
+
+install_package "enigma2-plugin-systemplugins-grab"
+install_package "curl"
+install_package "wget"
+
+echo "Installing Python dependencies..."
+
+if [ "$PYTHON" = "py2" ]; then
+    install_package "python-requests"
+    install_package "python-urllib3"
+    install_package "python-chardet"
+    install_package "python-six"
+else
+    install_package "python3-requests"
+    install_package "python3-urllib3"
+    install_package "python3-chardet"
+    install_package "python3-six"
+fi
+
+echo "Installing IPTV and streaming dependencies..."
+
+install_package "enigma2-plugin-systemplugins-serviceapp"
+
+if [ "$PYTHON" = "py3" ]; then
+    install_package "python3-youtube-dl"
+    install_package "python3-yt-dlp"
+fi
+
+install_package "enigma2-plugin-extensions-ytdlpwrapper"
+install_package "enigma2-plugin-extensions-ytdlwrapper"
+install_package "enigma2-plugin-extensions-streamlinkwrapper"
+install_package "streamlinksrv"
+
+echo "Verifying Python requests module..."
+
+if "$PYTHON_CMD" -c 'import requests' >/dev/null 2>&1; then
+    echo "Requests module available"
+else
+    echo "Warning: Requests module is not available"
 fi
 
 echo "Preparing temporary directory..."

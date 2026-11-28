@@ -1,3 +1,406 @@
-z="
-";gLz=' "py';GMz=' "Re';YMz='rm -';AJz='2 Py';OBz=' "==';FDz='ed: ';VOz='ific';vCz=' pac';sDz='ersi';oCz='>&1;';SBz=' Emi';fBz='onf ';PCz='[ -d';DRz=' "Em';WIz='Pyth';LLz='sts ';ABz='R=""';aBz=' -f ';uJz='l ok';YPz='UGIN';lRz='emct';xOz='chiv';dNz='o.ta';mHz='dule';XHz='o "$';BRz='d"';pBz='d -v';SOz='o-ch';LOz='OK" ';YQz='opy ';iQz=' 64-';PJz='inst';UHz='brea';cCz='et"';fCz='pkg/';VKz=': $p';nMz='cd "';KPz='ory.';gIz='even';UOz='cert';cPz='d pl';bPz='ecte';ZJz='$pkg';CHz='cont';DJz='terp';VBz='o Fu';Az='TMPP';LNz='ds/m';NHz='"$li';BJz=': $P';rRz='ng i';gJz=' "Dr';AMz='on r';cMz='mkdi';Nz='RCHI';YCz='Drea';uBz=' 2>&';Vz='AME=';iRz='-v s';rGz='usr/';XDz='-v "';qQz='4"; ';pFz=' -n ';yPz=' -30';SNz='ream';BNz='.com';tGz='enig';HGz='/map';rHz='if c';uOz='corr';MKz='" -e';qFz='"$EN';BGz='-q '\''';WBz='ll I';HBz='ON_M';oFz='cted';EPz='hive';Lz='PLUG';FBz='ON_V';VJz=' "$p';LFz='n_in';oQz='N_DI';KFz='ytho';BSz='-9 e';FPz=' to ';TQz='GE/.';eQz='n fa';mGz='ry i';tOz=' or ';hFz='of e';wNz='etry';YJz='ng: ';nPz=' "Ar';tEz='r() ';nEz='rn 1';TGz=' gre';PKz='read';ZRz='"$PL';MGz='from';bEz='="$m';YRz=' -d ';JMz='odul';cHz='on_m';XLz='ugin';jEz='= "3';ZOz='"$UR';XEz='" ] ';wEz='ired';dRz='star';PHz='ies"';WDz='and ';AEz='[ -n';wLz='rdet';QMz='t av';SHz=' bin';YOz='VE" ';Yz='re"';GLz='|| t';xDz='/nul';sEz='hon_';LRz='Y!"';rMz='dire';XBz='nsta';kRz='mctl';xCz=' sys';DDz=' "De';ELz=' upd';iEz='or" ';vJz=' ins';gEz=' [ "';QLz='cies';lBz='a2 ]';aCz='R="a';wRz='ng k';uKz='acka';MHz='cho ';DCz='ce"';Pz='Emil';BMz='eque';xKz='..."';xHz='NPAT';ZFz='done';dDz='etur';ULz='gin-';rOz=' Inv';vIz='n; t';SKz=' $pk';kQz='in c';xPz='head';TNz='box/';jFz='ll |';qDz=' % s';qMz='ary ';kz='nsio';PPz='GE";';QKz='y in';PRz='ME"';nNz='DOWN';RFz='JOR"';DBz='MD="';vGz='bin;';cRz='h: $';lNz=' "$U';wFz='oc/$';ORz='N_NA';RBz=' "  ';TPz='ion ';yLz='rify';fGz='ed_m';MJz='    ';fHz='ted_';QRz=' "Sy';PQz='file';TLz='-plu';fFz='ID=$';oBz='mman';VFz='d_ma';tIz='ect_';JNz='refs';BKz='pkg ';nDz='rint';pNz='_OK=';dPz='ry n';JEz='"$ca';mQz='ns"';bHz='ind_';gMz='" ||';yFz='aps"';REz='nt(s';cDz='|| r';bGz='3"';fz='/pyt';WHz=' ech';Mz='IN_A';aFz='dete';pDz='.%d"';SPz='ract';GFz='on3;';hIz='t in';JGz='2"';oz='="/u';ZQz='in f';KCz='dpkg';XJz='0';iHz='ecki';QNz='SE_U';VHz='k';FIz=' "En';uGz='ma2.';eLz=' Pyt';cJz=' "$I';xNz=' 2 "';nRz='t en';nGz='n /u';AKz='if o';GGz='/$EN';HMz='ques';lKz='eq 0';YIz='on!"';OFz=' "$P';FLz='ate ';mEz='retu';eGz='"$de';uQz='led"';LCz=' >/d';QEz=' pri';dQz='atio';cEz='" = ';EEz=' ret';UIz='Enig';SRz='  $I';WMz='ecto';KJz='rsio';VMz=' dir';THz='ary"';TFz='$req';qLz='-req';lIz='lugi';PMz='s no';SGz='es"';ZNz='penS';CNz='/emi';SJz='age(';sOz='alid';CKz='stat';eEz=']; t';DHz='inue';iLz='"pyt';bCz='pt-g';kGz='d >/';KGz='ed P';kFz=' awk';WFz='jor"';TMz='alla';iDz='e" -';FMz=''\'' >/';GJz='  $P';HPz='orar';vKz='ge l';aGz='en';jMz='te t';hNz=' "Do';ZPz='_DIR';FGz='proc';ZMz='rf "';Sz='.tar';fJz='E" =';sPz='axde';TCz='igma';EBz='ON="';mz='AME"';rJz='"$pk';GHz='s=$(';KQz='llat';AGz='rep ';eCz='tc/o';qHz='."';lHz='n mo';tRz=' 4';Hz='E="$';qEz='find';jIz='atib';Iz='ATH/';EHz='libr';sRz='nit.';UFz='uire';CDz='fi';OCz='2>&1';uPz='7 -t';cLz='"wge';aIz='stal';NEz=''\''imp';tBz='null';bMz='PATH';CBz='ON_C';lLz='urll';OKz=' "Al';xz='INST';pQz='R" "';ZBz='if [';oNz='LOAD';sQz='-bit';pGz='in/e';hCz='.con';tDz='nfo[';OLz='depe';hJz='eamO';TJz='pkg=';jKz='esul';KDz='STAL';oJz=''\''${S';YBz='ller';yRz='ll..';ODz='on_i';GKz=' -q ';KHz='" 2>';gFz='(pid';gQz=' "/u';RDz='cand';MIz='HON_';tMz='y"';mCz='v/nu';Fz='ore"';pz='sr/l';NGz=' Eni';CIz='on:/';yBz='g/st';ePz='ot f';AOz='" -o';YFz='then';pKz='ould';jNz='adin';BCz='Open';HOz=' 0 ]';Tz='.gz"';RHz=''\''; t';UQz='" /;';tLz='-url';BOz='LUGI';CQz='ed s';PBz='====';UCz='2 ];';fLz='N" =';mMz='ry"';SCz='b/en';AFz='$1"';ERz='ilPa';ARz='aile';Rz='lPro';XRz='R"';GDz='$IMA';wz='PE="';nz='IR64';yKz='upda';iOz=' fai';wGz='[ -x';RPz=' ext';eRz='3 se';JKz='lled';UKz='ling';lPz='GIN_';qKz=' not';YLz='s-gr';HLz='rue';PGz='cess';UGz='p -q';eDz='n 1';SQz='-a "';nCz='ll 2';uHz='l 2>';gHz='r"; ';dBz='g/op';gDz='ion=';Oz='VE="';oLz='det"';LDz='LER)';IQz='ous ';WLz='empl';hPz='arch';RLz='age ';mPz='DIR"';KNz='/hea';yCz='tem!';GBz='ERSI';dEz='"2" ';VGz=' '\''li';jHz='ng E';NFz='te";';VPz='ed!"';kCz='get ';lFz=' '\''{p';CFz='e in';TOz='eck-';uMz='BASE';TDz='e="$';QOz='wget';Jz='stag';DEz='] ||';sLz='s"';eOz=' Plu';vOz='upte';oOz=' tar';VLz='syst';yMz='//gi';tQz=' cop';ZIz=' "In';kPz='$PLU';QCz=' /us';UNz=' "Us';MFz='fo "';bRz=' Pat';dz='/eni';APz=' "Ex';mIz='n in';ASz='kill';CJz='N"';EDz='tect';tKz='ng p';JFz='et_p';qPz='ts:"';LEz='ate"';cKz='-y "';CSz=' 0';bOz='|| [';vNz=' --r';hGz='omma';qCz=' "ER';EIz='ma'\'' ';lOz='ed a';OEz='ort ';IOz=' "$D';oHz='bili';eMz=' "$S';WQz='led ';lJz='quer';sHz='v "$';yEz='or="';vMz='_URL';xJz='ed";';fNz='ce P';FHz='arie';QBz='=="';LBz='MA_P';xGz=' "$b';mJz='y -W';SFz=' = "';PFz='YTHO';dGz=' -z ';cOz=' ! -';SDz='idat';oEz='rn 0';Bz='ATH=';XPz='E$PL';qRz=' usi';wOz='d ar';OOz='v wg';mOz='rchi';lMz='rary';uCz='rted';pMz='r te';eHz='etec';CRz='sync';ILz=' "Pa';aRz='64" ';eNz='r.gz';aPz=' Exp';yOz='e!"';DQz='ucce';EFz='hon2';Kz='e"';hOz='load';IMz='ts m';xFz='ID/m';kHz='a2 P';FOz='[ $?';JLz='ckag';Cz='"/tm';Dz='p/Em';MEz=' -c ';bNz='/Py2';VEz=' "$m';uRz='p 2';HCz=' com';SEz='0])'\''';IJz='D"';QJz='all_';sNz='curl';vLz='-cha';CCz='Sour';oPz='e co';UJz='"$1"';jJz='if d';MMz='ble"';nIz='on."';aKz='-get';dOz='s "$';FCz='pkg"';hDz='$("$';YKz='LLER';yHz='H="/';vFz='"/pr';vz='E_TY';xBz='/var';iIz='comp';LJz='n:  ';jLz='hon-';LKz=' "$i';ZEz='$ver';BHz=' || ';hBz=' [ -';OGz=' pro';bFz='ct_e';rFz='IGMA';AIz='lib/';pLz='six"';KBz='ENIG';YDz='$can';VQz=' Fai';fEz='py2"';IPz='y di';mBz=' && ';dLz='t"';EOz='E"';uFz=' -r ';mFz=' $1}';Zz='IN_D';bBz='/etc';qNz='v cu';bDz='>&1 ';iPz='ive!';PEz='sys;';CPz='ting';KMz='e av';eKz='>&1';pPz='nten';pRz='init';qIz='nmen';pIz='viro';vEz='requ';Xz='lSto';VIz='ma2 ';gCz='opkg';ANz='thub';hRz='p 3';RNz='RL/D';wMz='="ht';XFz=' ]; ';xEz='_maj';vRz=' 3';cGz='n 3 ';fPz='ound';fOz='gin ';GNz='oad-';JIz='d us';jCz='apt-';XCz='/dpk';QGz=' lib';aLz='"cur';WPz='d "$';eFz='() {';JRz='CESS';NBz='echo';wDz='/dev';kJz='pkg-';rIz='t...';VNz='mOS ';TRz=' "Py';EMz='if "';ALz='te >';GQz='movi';TIz='ect ';RGz='rari';HEz='majo';JOz='OWNL';QIz='reli';wJz='tall';ICz='mand';UPz='fail';nKz='rnin';eBz='kg.c';gOz='down';NIz='CMD"';lz='ns/$';aHz='if f';wHz='if P';nOz='ve..';EJz='rete';BLz='&1 |';cz='/lib';RIz='ably';sBz='dev/';gz='hon/';lQz='opy.';RKz='led:';jOz='led!';NRz=':   ';ZLz='ab"';fQz='iled';iGz='nd -';nHz='pati';DFz=' pyt';PIz='not ';ROz=' --n';CEz='on" ';URz='r: $';gNz='/Py3';WNz='ion"';MOz='-ne ';JDz='($IN';PDz='nfo(';kMz='empo';sGz='bin/';qz='ib64';gBz='] &&';MRz=' "Pl';rLz='uest';uEz='{';dKz='" >/';ez='gma2';cQz='IR" ';NDz='pyth';jBz='ib/e';SMz='epar';yQz='py f';DKz='us "';aDz='te" ';TKz='g"';lEz='py3"';DLz='ue';kOz='cd /';LHz='if e';rPz='" -m';qOz='f "$';kIz='le p';XNz='HON"';oRz='2';BIz='ma2/';XKz='NSTA';cNz='/Emi';QHz=' | g';mNz='RL"';aOz='L"';iJz='S" ]';FQz='lly"';rKz=' "Up';iFz='a2 2';kDz='mpor';wBz='hen';MDz='get_';tHz='e" >';KRz='FULL';lCz='>/de';rCz='ROR:';JCz=' -v ';AQz='e ve';xQz='t co';iNz='wnlo';fDz='vers';IFz='if g';tJz=' "in';dJz='MAGE';NQz='4"';ADz='exit';DOz='CHIV';vDz=''\'' 2>';ZKz='"apt';kNz='g pl';POz='et >';yGz='inar';YHz='s" |';VRz='MD"';hQz='ins"';YGz='\.'\'' ';NKz='q 1 ';gGz='&& c';nJz=' -f=';KLz='e li';VCz=' the';bJz='d=0';IIz='ifie';NPz='-C "';NNz='Stor';rQz=' "64';bIz='lati';aEz='sion';FFz='hon ';aJz='alle';hHz=' "Ch';hz='Plug';NJz='N_VE';XGz='hon3';bQz='!"';UBz='elPr';YEz='te"';sKz='dati';iCz='f ];';nBz='! co';UMz='tion';RJz='pack';HFz=' do';DPz=' arc';WCz='n';wIz=' "--';BBz='PYTH';JPz='rect';DIz='\';PNz='"$BA';OHz='brar';jGz='v ld';fRz='cond';vBz='1; t';nQz='p -a';LGz='n 2 ';GEz='1';dMz='r -p';GCz='elif';sCz=' Uns';NLz='tem ';nLz='char';mDz='s; p';hLz='2" ]';GPz='temp';eIz='ed t';OQz=' plu';rBz='g >/';JHz='nary';HQz='revi';EKz='l | ';pJz='tatu';bLz='l"';GRz='ro I';PLz='nden';tPz='pth ';pOz=' -tz';XMz='ry..';TEz=' 2>/';nFz=''\'')';UDz='1"';rEz='_pyt';BDz=' 1';MCz='ev/n';lGz='bina';CGz='libp';Wz='"Emi';VDz='comm';gKz='lt=$';DGz='n2\.';yJz='d=1';KEz='ndid';RQz=' cp ';DMz='le..';TBz='lPan';IDz='YPE ';tz='"';uDz=':2])';lDz='t sy';mKz=' "Wa';ONz='URL=';cFz='a_py';ECz='R="o';aNz='urce';az='IR="';yIz='--"';BFz='for ';Ez='ilSt';ACz='atus';BEz=' "$v';aMz='$TMP';WEz='ajor';KKz='"; t';JJz=' "Ve';QDz=') {';hKz='?';IHz='"$bi';SIz=' det';OIz=' Can';HRz='LLED';HNz='plug';tNz=' -fL';kEz='" ];';QQz='s...';LIz='$PYT';NOz='1 ] ';MQz='DIR6';LQz='ion.';tFz='&& [';iMz='crea';fMz='TAGE';jPz='pect';uNz=' -sS';oDz='("%d';dCz='f /e';fIz='o pr';mRz='l re';BQz='rifi';oKz='g: C';rDz='ys.v';FKz='grep';IKz=':.*i';yNz='$URL';HIz=' ver';gPz=' in ';hMz=' {';qJz='s}'\'' ';WRz='th: ';ZGz='; th';bKz='all ';eJz='_TYP';GOz=' -eq';LMz='aila';ZCz='mOS"';dIz='bort';dFz='thon';IGz='s"; ';vHz='&1; ';xLz='-six';MPz=' -xz';qGz='a2 /';CMz='modu';MBz='ID="';fKz='resu';rNz='rl >';aQz='iles';jz='Exte';HKz='"^St';jDz='c '\''i';WOz='-q -';AHz='y" ]';LPz='.."';HJz='N_CM';kLz='ests';jQz='bit ';SLz='"eni';EQz='ssfu';ENz='il/d';FJz='r:  ';vPz='ype ';xMz='tps:';Qz='Pane';UEz=')';sz='US="';IEz='r=$(';hEz='$maj';uz='IMAG';IBz='AJOR';XIz='on v';OJz='RSIO';ZHz='\.'\'';';JBz='=""';uLz='lib3';kKz='t" -';wQz='4-bi';wCz='kage';rz='STAT';wKz='ists';FNz='ownl';sMz='ctor';XOz='O "$';QFz='N_MA';gRz='slee';sFz='_PID';XQz='to c';xRz='illa';pHz='ty..';pCz='else';oMz='ente';JQz='in i';COz='N_AR';QPz=' Arc';YNz='RL/O';HHz='ldd ';OMz='le i';oGz='sr/b';MNz='ain/';sIz='if !';INz='raw/';qBz=' dpk';KOz='OAD_';Uz='IN_N';BPz='trac';jRz='yste';Gz='STAG';GIz='2 mo';CLz='| tr';wPz='d 2>';yDz='l)';RCz='r/li';FRz='nelP';uIz='ma_p';WJz='kg" ';RMz=' "Pr';DNz='lnab';EGz=''\'' "/';MLz='ted"';cBz='/opk';iz='ins/';vQz='g: 6';dHz=' "$d';WKz='kg"';tCz='uppo';iKz=' "$r';sJz='g" 2';mLz='ib3"';bz='/usr';KIz='ing ';NCz='ull ';ZDz='dida';cIz='on a';iBz='d /u';WGz='bpyt';RRz='stem';HDz='GE_T';oIz='n en';xIz='----';kBz='nigm';IRz=' SUC';FEz='urn ';pEz='}';OPz='$STA';NMz='g: R';yz='ALLE';
-eval "$Az$Bz$Cz$Dz$Ez$Fz$z$Gz$Hz$Az$Iz$Jz$Kz$z$Lz$Mz$Nz$Oz$Pz$Qz$Rz$Sz$Tz$z$Lz$Uz$Vz$Wz$Xz$Yz$z$Lz$Zz$az$bz$cz$dz$ez$fz$gz$hz$iz$jz$kz$lz$Lz$Uz$mz$z$Lz$Zz$nz$oz$pz$qz$dz$ez$fz$gz$hz$iz$jz$kz$lz$Lz$Uz$mz$z$rz$sz$tz$z$uz$vz$wz$tz$z$xz$yz$ABz$z$BBz$CBz$DBz$tz$z$BBz$EBz$tz$z$BBz$FBz$GBz$EBz$tz$z$BBz$HBz$IBz$JBz$z$KBz$LBz$MBz$tz$z$NBz$OBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$QBz$z$NBz$RBz$SBz$TBz$UBz$VBz$WBz$XBz$YBz$tz$z$NBz$OBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$QBz$z$ZBz$aBz$bBz$cBz$dBz$eBz$fBz$gBz$hBz$iBz$pz$jBz$kBz$lBz$mBz$nBz$oBz$pBz$qBz$rBz$sBz$tBz$uBz$vBz$wBz$z$rz$sz$xBz$cz$cBz$yBz$ACz$tz$z$uz$vz$wz$BCz$CCz$DCz$z$xz$yz$ECz$FCz$z$GCz$HCz$ICz$JCz$KCz$LCz$MCz$NCz$OCz$mBz$PCz$QCz$RCz$SCz$TCz$UCz$VCz$WCz$z$rz$sz$xBz$cz$XCz$yBz$ACz$tz$z$uz$vz$wz$YCz$ZCz$z$xz$yz$aCz$bCz$cCz$z$GCz$hBz$dCz$eCz$fCz$gCz$hCz$iCz$VCz$WCz$z$rz$sz$xBz$cz$cBz$yBz$ACz$tz$z$uz$vz$wz$BCz$CCz$DCz$z$xz$yz$ECz$FCz$z$GCz$HCz$ICz$JCz$jCz$kCz$lCz$mCz$nCz$oCz$VCz$WCz$z$rz$sz$xBz$cz$XCz$yBz$ACz$tz$z$uz$vz$wz$YCz$ZCz$z$xz$yz$aCz$bCz$cCz$z$pCz$z$NBz$qCz$rCz$sCz$tCz$uCz$vCz$wCz$xCz$yCz$tz$z$ADz$BDz$z$CDz$z$NBz$DDz$EDz$FDz$GDz$HDz$IDz$JDz$KDz$LDz$tz$z$MDz$NDz$ODz$PDz$QDz$z$RDz$SDz$TDz$UDz$z$VDz$WDz$XDz$YDz$ZDz$aDz$lCz$mCz$nCz$bDz$cDz$dDz$eDz$z$fDz$gDz$hDz$RDz$SDz$iDz$jDz$kDz$lDz$mDz$nDz$oDz$pDz$qDz$rDz$sDz$ODz$tDz$uDz$vDz$wDz$xDz$yDz$z$AEz$BEz$sDz$CEz$DEz$EEz$FEz$GEz$z$HEz$IEz$JEz$KEz$LEz$MEz$NEz$OEz$PEz$QEz$REz$rDz$sDz$ODz$tDz$SEz$TEz$sBz$tBz$UEz$z$AEz$VEz$WEz$XEz$cDz$dDz$eDz$z$BBz$CBz$DBz$YDz$ZDz$YEz$z$BBz$FBz$GBz$EBz$ZEz$aEz$tz$z$BBz$HBz$IBz$bEz$WEz$tz$z$ZBz$VEz$WEz$cEz$dEz$eEz$wBz$z$BBz$EBz$fEz$z$GCz$gEz$hEz$iEz$jEz$kEz$VCz$WCz$z$BBz$EBz$lEz$z$pCz$z$mEz$nEz$z$CDz$z$mEz$oEz$z$pEz$z$qEz$rEz$sEz$HEz$tEz$uEz$z$vEz$wEz$xEz$yEz$AFz$z$BFz$RDz$SDz$CFz$DFz$EFz$DFz$FFz$NDz$GFz$HFz$z$IFz$JFz$KFz$LFz$MFz$YDz$ZDz$NFz$VCz$WCz$z$ZBz$OFz$PFz$QFz$RFz$SFz$TFz$UFz$VFz$WFz$XFz$YFz$z$mEz$oEz$z$CDz$z$CDz$z$ZFz$z$mEz$nEz$z$pEz$z$aFz$bFz$kBz$cFz$dFz$eFz$z$KBz$LBz$fFz$gFz$hFz$kBz$iFz$lCz$mCz$jFz$kFz$lFz$nDz$mFz$nFz$z$aFz$oFz$xEz$yEz$tz$z$ZBz$pFz$qFz$rFz$sFz$XEz$tFz$uFz$vFz$wFz$KBz$LBz$xFz$yFz$XFz$YFz$z$IFz$AGz$BGz$CGz$KFz$DGz$EGz$FGz$GGz$rFz$sFz$HGz$IGz$YFz$z$aFz$oFz$xEz$yEz$JGz$z$NBz$DDz$EDz$KGz$KFz$LGz$MGz$NGz$ez$OGz$PGz$QGz$RGz$SGz$z$GCz$TGz$UGz$VGz$WGz$XGz$YGz$vFz$wFz$KBz$LBz$xFz$yFz$ZGz$aGz$z$aFz$oFz$xEz$yEz$bGz$z$NBz$DDz$EDz$KGz$KFz$cGz$MGz$NGz$ez$OGz$PGz$QGz$RGz$SGz$z$CDz$z$CDz$z$ZBz$dGz$eGz$EDz$fGz$WEz$XEz$gGz$hGz$iGz$jGz$kGz$sBz$tBz$uBz$vBz$wBz$z$BFz$lGz$mGz$nGz$oGz$pGz$kBz$qGz$rGz$sGz$tGz$uGz$vGz$HFz$z$wGz$xGz$yGz$AHz$BHz$CHz$DHz$z$EHz$FHz$GHz$HHz$IHz$JHz$KHz$wDz$xDz$yDz$z$LHz$MHz$NHz$OHz$PHz$QHz$AGz$BGz$CGz$KFz$DGz$RHz$wBz$z$aFz$oFz$xEz$yEz$JGz$z$NBz$DDz$EDz$KGz$KFz$LGz$MGz$NGz$ez$SHz$THz$z$UHz$VHz$z$GCz$WHz$XHz$EHz$FHz$YHz$TGz$UGz$VGz$WGz$XGz$ZHz$VCz$WCz$z$aFz$oFz$xEz$yEz$bGz$z$NBz$DDz$EDz$KGz$KFz$cGz$MGz$NGz$ez$SHz$THz$z$UHz$VHz$z$CDz$z$ZFz$z$CDz$z$ZBz$pFz$eGz$EDz$fGz$WEz$kEz$VCz$WCz$z$aHz$bHz$NDz$cHz$WEz$dHz$eHz$fHz$HEz$gHz$YFz$z$mEz$oEz$z$CDz$z$CDz$z$NBz$hHz$iHz$jHz$kBz$kHz$KFz$lHz$mHz$HCz$nHz$oHz$pHz$qHz$z$BFz$RDz$SDz$CFz$DFz$EFz$DFz$FFz$NDz$GFz$HFz$z$rHz$hGz$iGz$sHz$RDz$SDz$tHz$wDz$xDz$uHz$vHz$YFz$z$wHz$PFz$xHz$yHz$rGz$AIz$tGz$BIz$NDz$CIz$rGz$AIz$NDz$CEz$DIz$z$JEz$KEz$LEz$MEz$NEz$OEz$tGz$EIz$lCz$mCz$nCz$oCz$VCz$WCz$z$IFz$JFz$KFz$LFz$MFz$YDz$ZDz$NFz$VCz$WCz$z$NBz$FIz$TCz$GIz$mHz$HIz$IIz$JIz$KIz$LIz$MIz$NIz$z$mEz$oEz$z$CDz$z$CDz$z$CDz$z$ZFz$z$NBz$qCz$rCz$OIz$PIz$QIz$RIz$SIz$TIz$UIz$VIz$WIz$XIz$sDz$YIz$z$NBz$ZIz$aIz$bIz$cIz$dIz$eIz$fIz$gIz$hIz$iIz$jIz$kIz$lIz$mIz$aIz$bIz$nIz$z$mEz$nEz$z$pEz$z$NBz$hHz$iHz$jHz$kBz$kHz$KFz$oIz$pIz$qIz$rIz$tz$z$sIz$SIz$tIz$tGz$uIz$KFz$vIz$wBz$z$ADz$BDz$z$CDz$z$NBz$wIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$yIz$z$NBz$FIz$TCz$AJz$dFz$BJz$PFz$CJz$z$NBz$ZIz$DJz$EJz$FJz$GJz$PFz$HJz$IJz$z$NBz$JJz$KJz$LJz$MJz$GJz$PFz$NJz$OJz$CJz$z$NBz$wIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$xIz$yIz$z$PJz$QJz$RJz$SJz$QDz$z$TJz$UJz$z$AEz$VJz$WJz$DEz$EEz$FEz$XJz$z$NBz$hHz$iHz$YJz$ZJz$tz$z$PJz$aJz$bJz$z$ZBz$cJz$dJz$eJz$fJz$gJz$hJz$iJz$ZGz$aGz$z$jJz$kJz$lJz$mJz$nJz$oJz$pJz$qJz$rJz$sJz$lCz$mCz$jFz$TGz$UGz$tJz$aIz$uJz$vJz$wJz$xJz$VCz$WCz$z$PJz$aJz$yJz$z$CDz$z$pCz$z$AKz$BKz$CKz$DKz$ZJz$KHz$wDz$xDz$EKz$FKz$GKz$HKz$ACz$IKz$XBz$JKz$KKz$wBz$z$PJz$aJz$yJz$z$CDz$z$CDz$z$ZBz$LKz$XBz$JKz$MKz$NKz$eEz$wBz$z$NBz$OKz$PKz$QKz$aIz$RKz$SKz$TKz$z$mEz$oEz$z$CDz$z$NBz$ZIz$aIz$UKz$VKz$WKz$z$ZBz$cJz$XKz$YKz$cEz$ZKz$aKz$kEz$VCz$WCz$z$jCz$kCz$PJz$bKz$cKz$ZJz$dKz$sBz$tBz$uBz$GEz$z$pCz$z$gCz$vJz$wJz$VJz$WJz$lCz$mCz$nCz$eKz$z$CDz$z$fKz$gKz$hKz$z$ZBz$iKz$jKz$kKz$lKz$XFz$YFz$z$NBz$ZIz$aIz$RKz$SKz$TKz$z$pCz$z$NBz$mKz$nKz$oKz$pKz$qKz$vJz$wJz$SKz$TKz$z$CDz$z$mEz$oEz$z$pEz$z$NBz$rKz$sKz$tKz$uKz$vKz$wKz$xKz$z$ZBz$cJz$XKz$YKz$cEz$ZKz$aKz$kEz$VCz$WCz$z$jCz$kCz$yKz$ALz$wDz$xDz$uHz$BLz$CLz$DLz$z$pCz$z$gCz$ELz$FLz$lCz$mCz$nCz$bDz$GLz$HLz$z$CDz$z$NBz$ILz$JLz$KLz$LLz$yKz$MLz$z$NBz$ZIz$aIz$UKz$xCz$NLz$OLz$PLz$QLz$xKz$z$PJz$QJz$RJz$RLz$SLz$ez$TLz$ULz$VLz$WLz$XLz$YLz$ZLz$z$PJz$QJz$RJz$RLz$aLz$bLz$z$PJz$QJz$RJz$RLz$cLz$dLz$z$NBz$ZIz$aIz$UKz$eLz$FFz$OLz$PLz$QLz$xKz$z$ZBz$OFz$PFz$fLz$gLz$hLz$ZGz$aGz$z$PJz$QJz$RJz$RLz$iLz$jLz$vEz$kLz$tz$z$PJz$QJz$RJz$RLz$iLz$jLz$lLz$mLz$z$PJz$QJz$RJz$RLz$iLz$jLz$nLz$oLz$z$PJz$QJz$RJz$RLz$iLz$jLz$pLz$z$pCz$z$PJz$QJz$RJz$RLz$iLz$XGz$qLz$rLz$sLz$z$PJz$QJz$RJz$RLz$iLz$XGz$tLz$uLz$tz$z$PJz$QJz$RJz$RLz$iLz$XGz$vLz$wLz$tz$z$PJz$QJz$RJz$RLz$iLz$XGz$xLz$tz$z$CDz$z$NBz$JJz$yLz$KIz$WIz$AMz$BMz$LLz$CMz$DMz$qHz$z$EMz$LIz$MIz$NIz$MEz$NEz$OEz$vEz$kLz$FMz$sBz$tBz$uBz$vBz$wBz$z$NBz$GMz$HMz$IMz$JMz$KMz$LMz$MMz$z$pCz$z$NBz$mKz$nKz$NMz$BMz$LLz$CMz$OMz$PMz$QMz$LMz$MMz$z$CDz$z$NBz$RMz$SMz$KIz$PJz$TMz$UMz$VMz$WMz$XMz$qHz$z$YMz$ZMz$aMz$bMz$tz$z$cMz$dMz$eMz$fMz$gMz$hMz$z$NBz$qCz$rCz$OIz$PIz$iMz$jMz$kMz$lMz$VMz$WMz$mMz$z$ADz$BDz$z$pEz$z$nMz$aMz$bMz$gMz$hMz$z$NBz$qCz$rCz$OIz$PIz$oMz$pMz$kDz$qMz$rMz$sMz$tMz$z$ADz$BDz$z$pEz$z$uMz$vMz$wMz$xMz$yMz$ANz$BNz$CNz$DNz$ENz$FNz$GNz$HNz$iz$INz$JNz$KNz$LNz$MNz$Pz$NNz$Kz$z$ZBz$cJz$dJz$eJz$fJz$gJz$hJz$iJz$ZGz$aGz$z$ONz$PNz$QNz$RNz$SNz$TNz$Pz$Qz$Rz$Sz$Tz$z$NBz$UNz$KIz$YCz$VNz$fDz$WNz$z$GCz$gEz$LIz$XNz$SFz$fEz$XFz$YFz$z$ONz$PNz$QNz$YNz$ZNz$aNz$bNz$cNz$TBz$UBz$dNz$eNz$tz$z$NBz$UNz$KIz$BCz$CCz$fNz$KFz$LGz$fDz$WNz$z$pCz$z$ONz$PNz$QNz$YNz$ZNz$aNz$gNz$cNz$TBz$UBz$dNz$eNz$tz$z$NBz$UNz$KIz$BCz$CCz$fNz$KFz$cGz$fDz$WNz$z$CDz$z$NBz$hNz$iNz$jNz$kNz$XLz$xKz$z$NBz$lNz$mNz$z$nNz$oNz$pNz$XJz$z$rHz$hGz$iGz$qNz$rNz$wDz$xDz$uHz$vHz$YFz$z$sNz$tNz$uNz$vNz$wNz$xNz$yNz$AOz$OFz$BOz$COz$DOz$EOz$z$FOz$GOz$HOz$mBz$nNz$oNz$pNz$GEz$z$CDz$z$ZBz$IOz$JOz$KOz$LOz$MOz$NOz$gGz$hGz$iGz$OOz$POz$wDz$xDz$uHz$vHz$YFz$z$QOz$ROz$SOz$TOz$UOz$VOz$FLz$WOz$XOz$Lz$Mz$Nz$YOz$ZOz$aOz$z$FOz$GOz$HOz$mBz$nNz$oNz$pNz$GEz$z$CDz$z$ZBz$IOz$JOz$KOz$LOz$MOz$NOz$bOz$cOz$dOz$Lz$Mz$Nz$YOz$eEz$wBz$z$NBz$qCz$rCz$eOz$fOz$gOz$hOz$iOz$jOz$tz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$NBz$JJz$yLz$KIz$gOz$hOz$lOz$mOz$nOz$qHz$z$sIz$oOz$pOz$qOz$Lz$Mz$Nz$YOz$lCz$mCz$nCz$oCz$VCz$WCz$z$NBz$qCz$rCz$rOz$sOz$tOz$uOz$vOz$wOz$xOz$yOz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$NBz$APz$BPz$CPz$DPz$EPz$FPz$GPz$HPz$IPz$JPz$KPz$LPz$z$sIz$oOz$MPz$qOz$Lz$Mz$Nz$YOz$NPz$OPz$PPz$VCz$WCz$z$NBz$qCz$rCz$QPz$EPz$RPz$SPz$TPz$UPz$VPz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$ZBz$cOz$WPz$Gz$XPz$YPz$ZPz$kEz$VCz$WCz$z$NBz$qCz$rCz$aPz$bPz$cPz$XLz$VMz$WMz$dPz$ePz$fPz$gPz$hPz$iPz$tz$z$NBz$APz$jPz$FDz$kPz$lPz$mPz$z$NBz$nPz$xOz$oPz$pPz$qPz$z$qEz$eMz$fMz$rPz$sPz$tPz$uPz$vPz$wPz$wDz$xDz$EKz$xPz$yPz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$NBz$nPz$xOz$AQz$BQz$CQz$DQz$EQz$FQz$z$NBz$GMz$GQz$tKz$HQz$IQz$HNz$JQz$XBz$KQz$LQz$LPz$z$YMz$ZMz$kPz$lPz$mPz$z$YMz$ZMz$kPz$lPz$MQz$NQz$z$NBz$ZIz$aIz$UKz$OQz$fOz$PQz$QQz$tz$z$sIz$RQz$SQz$OPz$TQz$UQz$VCz$WCz$z$NBz$qCz$rCz$VQz$WQz$XQz$YQz$HNz$ZQz$aQz$bQz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$ZBz$cOz$WPz$Lz$Zz$cQz$eEz$wBz$z$NBz$qCz$rCz$eOz$fOz$PJz$TMz$UMz$HIz$VOz$dQz$eQz$fQz$bQz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$ADz$BDz$z$CDz$z$ZBz$cJz$dJz$eJz$fJz$gJz$hJz$iJz$mBz$PCz$gQz$pz$qz$dz$ez$fz$gz$hz$hQz$XFz$YFz$z$NBz$ZIz$aIz$UKz$iQz$jQz$HNz$kQz$lQz$LPz$z$cMz$dMz$gQz$pz$qz$dz$ez$fz$gz$hz$iz$jz$kz$mQz$z$YMz$ZMz$kPz$lPz$MQz$NQz$z$rHz$nQz$OFz$BOz$oQz$pQz$kPz$lPz$MQz$qQz$YFz$z$NBz$rQz$sQz$tQz$QKz$aIz$uQz$z$pCz$z$NBz$mKz$nKz$vQz$wQz$xQz$yQz$ARz$BRz$z$CDz$z$CDz$z$kOz$z$YMz$ZMz$aMz$bMz$tz$z$CRz$z$NBz$OBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$QBz$z$NBz$DRz$ERz$FRz$GRz$XKz$HRz$IRz$JRz$KRz$LRz$z$NBz$OBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$QBz$z$NBz$MRz$XLz$NRz$GJz$BOz$ORz$PRz$z$NBz$QRz$RRz$NRz$SRz$dJz$eJz$EOz$z$NBz$TRz$dFz$NRz$GJz$PFz$CJz$z$NBz$JJz$KJz$LJz$GJz$PFz$NJz$OJz$CJz$z$NBz$ZIz$DJz$EJz$URz$BBz$CBz$VRz$z$NBz$ILz$WRz$MJz$GJz$BOz$oQz$XRz$z$ZBz$YRz$ZRz$YPz$ZPz$aRz$eEz$wBz$z$NBz$rQz$sQz$bRz$cRz$Lz$Zz$nz$tz$z$CDz$z$NBz$OBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$PBz$QBz$z$NBz$GMz$dRz$CPz$NGz$ez$gPz$eRz$fRz$QQz$tz$z$gRz$hRz$z$ZBz$cJz$dJz$eJz$fJz$gJz$hJz$iJz$mBz$VDz$WDz$iRz$jRz$kRz$LCz$MCz$NCz$OCz$ZGz$aGz$z$VLz$lRz$mRz$dRz$nRz$TCz$oRz$z$GCz$HCz$ICz$JCz$pRz$LCz$MCz$NCz$OCz$ZGz$aGz$z$NBz$GMz$dRz$CPz$qRz$rRz$sRz$LPz$z$pRz$tRz$z$gRz$uRz$z$pRz$vRz$z$pCz$z$NBz$GMz$dRz$CPz$qRz$wRz$xRz$yRz$qHz$z$ASz$bKz$BSz$kBz$iFz$lCz$mCz$jFz$CLz$DLz$z$CDz$z$ADz$CSz"
+#!/bin/sh
+
+TMPPATH="/tmp/EmilStore"
+STAGE="$TMPPATH/stage"
+PLUGIN_ARCHIVE="EmilPanelPro.tar.gz"
+PLUGIN_NAME="EmilStore"
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/$PLUGIN_NAME"
+PLUGIN_DIR64="/usr/lib64/enigma2/python/Plugins/Extensions/$PLUGIN_NAME"
+
+STATUS=""
+IMAGE_TYPE=""
+INSTALLER=""
+PYTHON_CMD=""
+PYTHON=""
+PYTHON_VERSION=""
+PYTHON_MAJOR=""
+ENIGMA_PID=""
+
+echo "========================================"
+echo "   EmilPanelPro Full Installer"
+echo "========================================"
+
+if [ -f /etc/opkg/opkg.conf ] && [ -d /usr/lib/enigma2 ] && ! command -v dpkg >/dev/null 2>&1; then
+    STATUS="/var/lib/opkg/status"
+    IMAGE_TYPE="OpenSource"
+    INSTALLER="opkg"
+elif command -v dpkg >/dev/null 2>&1 && [ -d /usr/lib/enigma2 ]; then
+    STATUS="/var/lib/dpkg/status"
+    IMAGE_TYPE="DreamOS"
+    INSTALLER="apt-get"
+elif [ -f /etc/opkg/opkg.conf ]; then
+    STATUS="/var/lib/opkg/status"
+    IMAGE_TYPE="OpenSource"
+    INSTALLER="opkg"
+elif command -v apt-get >/dev/null 2>&1; then
+    STATUS="/var/lib/dpkg/status"
+    IMAGE_TYPE="DreamOS"
+    INSTALLER="apt-get"
+else
+    echo "ERROR: Unsupported package system!"
+    exit 1
+fi
+
+echo "Detected: $IMAGE_TYPE ($INSTALLER)"
+
+get_python_info() {
+    candidate="$1"
+
+    command -v "$candidate" >/dev/null 2>&1 || return 1
+
+    version=$("$candidate" -c 'import sys; print("%d.%d" % sys.version_info[:2])' 2>/dev/null)
+
+    [ -n "$version" ] || return 1
+
+    major=$("$candidate" -c 'import sys; print(sys.version_info[0])' 2>/dev/null)
+
+    [ -n "$major" ] || return 1
+
+    PYTHON_CMD="$candidate"
+    PYTHON_VERSION="$version"
+    PYTHON_MAJOR="$major"
+
+    if [ "$major" = "2" ]; then
+        PYTHON="py2"
+    elif [ "$major" = "3" ]; then
+        PYTHON="py3"
+    else
+        return 1
+    fi
+
+    return 0
+}
+
+find_python_major() {
+    required_major="$1"
+
+    for candidate in python2 python python3; do
+        if get_python_info "$candidate"; then
+            if [ "$PYTHON_MAJOR" = "$required_major" ]; then
+                return 0
+            fi
+        fi
+    done
+
+    return 1
+}
+
+detect_enigma_python() {
+    ENIGMA_PID=$(pidof enigma2 2>/dev/null | awk '{print $1}')
+
+    detected_major=""
+
+    if [ -n "$ENIGMA_PID" ] && [ -r "/proc/$ENIGMA_PID/maps" ]; then
+        if grep -q 'libpython2\.' "/proc/$ENIGMA_PID/maps"; then
+            detected_major="2"
+            echo "Detected Python 2 from Enigma2 process libraries"
+        elif grep -q 'libpython3\.' "/proc/$ENIGMA_PID/maps"; then
+            detected_major="3"
+            echo "Detected Python 3 from Enigma2 process libraries"
+        fi
+    fi
+
+    if [ -z "$detected_major" ] && command -v ldd >/dev/null 2>&1; then
+        for binary in /usr/bin/enigma2 /usr/bin/enigma2.bin; do
+            [ -x "$binary" ] || continue
+
+            libraries=$(ldd "$binary" 2>/dev/null)
+
+            if echo "$libraries" | grep -q 'libpython2\.'; then
+                detected_major="2"
+                echo "Detected Python 2 from Enigma2 binary"
+                break
+            elif echo "$libraries" | grep -q 'libpython3\.'; then
+                detected_major="3"
+                echo "Detected Python 3 from Enigma2 binary"
+                break
+            fi
+        done
+    fi
+
+    if [ -n "$detected_major" ]; then
+        if find_python_major "$detected_major"; then
+            return 0
+        fi
+    fi
+
+    echo "Checking Enigma2 Python module compatibility..."
+
+    for candidate in python2 python python3; do
+        if command -v "$candidate" >/dev/null 2>&1; then
+            if PYTHONPATH="/usr/lib/enigma2/python:/usr/lib/python" \
+                "$candidate" -c 'import enigma' >/dev/null 2>&1; then
+
+                if get_python_info "$candidate"; then
+                    echo "Enigma2 module verified using $PYTHON_CMD"
+                    return 0
+                fi
+            fi
+        fi
+    done
+
+    echo "ERROR: Cannot reliably detect Enigma2 Python version!"
+    echo "Installation aborted to prevent incompatible plugin installation."
+    return 1
+}
+
+echo "Checking Enigma2 Python environment..."
+
+if ! detect_enigma_python; then
+    exit 1
+fi
+
+echo "----------------------------------------"
+echo "Enigma2 Python: $PYTHON"
+echo "Interpreter:    $PYTHON_CMD"
+echo "Version:        $PYTHON_VERSION"
+echo "----------------------------------------"
+
+install_package() {
+    pkg="$1"
+
+    [ -n "$pkg" ] || return 0
+
+    echo "Checking: $pkg"
+
+    installed=0
+
+    if [ "$IMAGE_TYPE" = "DreamOS" ]; then
+        if dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null | grep -q "install ok installed"; then
+            installed=1
+        fi
+    else
+        if opkg status "$pkg" 2>/dev/null | grep -q "^Status:.*installed"; then
+            installed=1
+        fi
+    fi
+
+    if [ "$installed" -eq 1 ]; then
+        echo "Already installed: $pkg"
+        return 0
+    fi
+
+    echo "Installing: $pkg"
+
+    if [ "$INSTALLER" = "apt-get" ]; then
+        apt-get install -y "$pkg" >/dev/null 2>&1
+    else
+        opkg install "$pkg" >/dev/null 2>&1
+    fi
+
+    result=$?
+
+    if [ "$result" -eq 0 ]; then
+        echo "Installed: $pkg"
+    else
+        echo "Warning: Could not install $pkg"
+    fi
+
+    return 0
+}
+
+echo "Updating package lists..."
+
+if [ "$INSTALLER" = "apt-get" ]; then
+    apt-get update >/dev/null 2>&1 || true
+else
+    opkg update >/dev/null 2>&1 || true
+fi
+
+echo "Package lists updated"
+
+echo "Installing system dependencies..."
+
+install_package "enigma2-plugin-systemplugins-grab"
+install_package "curl"
+install_package "wget"
+
+echo "Installing Python dependencies..."
+
+if [ "$PYTHON" = "py2" ]; then
+    install_package "python-requests"
+    install_package "python-urllib3"
+    install_package "python-chardet"
+    install_package "python-six"
+else
+    install_package "python3-requests"
+    install_package "python3-urllib3"
+    install_package "python3-chardet"
+    install_package "python3-six"
+fi
+
+echo "Installing IPTV and streaming dependencies..."
+
+install_package "enigma2-plugin-systemplugins-serviceapp"
+
+if [ "$PYTHON" = "py3" ]; then
+    install_package "python3-youtube-dl"
+    install_package "python3-yt-dlp"
+fi
+
+install_package "enigma2-plugin-extensions-ytdlpwrapper"
+install_package "enigma2-plugin-extensions-ytdlwrapper"
+install_package "enigma2-plugin-extensions-streamlinkwrapper"
+install_package "streamlinksrv"
+
+echo "Verifying Python requests module..."
+
+if "$PYTHON_CMD" -c 'import requests' >/dev/null 2>&1; then
+    echo "Requests module available"
+else
+    echo "Warning: Requests module is not available"
+fi
+
+echo "Preparing installation directory..."
+
+rm -rf "$TMPPATH"
+
+mkdir -p "$STAGE" || {
+    echo "ERROR: Cannot create temporary directory"
+    exit 1
+}
+
+cd "$TMPPATH" || {
+    echo "ERROR: Cannot enter temporary directory"
+    exit 1
+}
+
+BASE_URL="https://github.com/emilnabil/download-plugins/raw/refs/heads/main/EmilStore"
+
+if [ "$IMAGE_TYPE" = "DreamOS" ]; then
+    URL="$BASE_URL/Dreambox/EmilPanelPro.tar.gz"
+    echo "Using DreamOS version"
+elif [ "$PYTHON" = "py2" ]; then
+    URL="$BASE_URL/OpenSurce/Py2/EmilPanelPro.tar.gz"
+    echo "Using OpenSource Python 2 version"
+else
+    URL="$BASE_URL/OpenSurce/Py3/EmilPanelPro.tar.gz"
+    echo "Using OpenSource Python 3 version"
+fi
+
+echo "Downloading plugin..."
+echo "$URL"
+
+DOWNLOAD_OK=0
+
+if command -v curl >/dev/null 2>&1; then
+    curl -fL -sS --retry 2 "$URL" -o "$PLUGIN_ARCHIVE"
+    [ $? -eq 0 ] && DOWNLOAD_OK=1
+fi
+
+if [ "$DOWNLOAD_OK" -ne 1 ] && command -v wget >/dev/null 2>&1; then
+    wget --no-check-certificate -q -O "$PLUGIN_ARCHIVE" "$URL"
+    [ $? -eq 0 ] && DOWNLOAD_OK=1
+fi
+
+if [ "$DOWNLOAD_OK" -ne 1 ] || [ ! -s "$PLUGIN_ARCHIVE" ]; then
+    echo "ERROR: Plugin download failed!"
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+echo "Verifying downloaded archive..."
+
+if ! tar -tzf "$PLUGIN_ARCHIVE" >/dev/null 2>&1; then
+    echo "ERROR: Invalid or corrupted archive!"
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+echo "Extracting archive to temporary directory..."
+
+if ! tar -xzf "$PLUGIN_ARCHIVE" -C "$STAGE"; then
+    echo "ERROR: Archive extraction failed!"
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+if [ ! -d "$STAGE$PLUGIN_DIR" ]; then
+    echo "ERROR: Expected plugin directory not found in archive!"
+    echo "Expected: $PLUGIN_DIR"
+    echo "Archive contents:"
+    find "$STAGE" -maxdepth 7 -type d 2>/dev/null | head -30
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+echo "Archive verified successfully"
+
+echo "Removing previous plugin installation..."
+
+rm -rf "$PLUGIN_DIR"
+rm -rf "$PLUGIN_DIR64"
+
+echo "Installing plugin files..."
+
+if ! cp -a "$STAGE/." /; then
+    echo "ERROR: Failed to copy plugin files!"
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+if [ ! -d "$PLUGIN_DIR" ]; then
+    echo "ERROR: Plugin installation verification failed!"
+    cd /
+    rm -rf "$TMPPATH"
+    exit 1
+fi
+
+if [ "$IMAGE_TYPE" = "DreamOS" ] && [ -d "/usr/lib64/enigma2/python/Plugins" ]; then
+    echo "Installing 64-bit plugin copy..."
+
+    mkdir -p "/usr/lib64/enigma2/python/Plugins/Extensions"
+
+    rm -rf "$PLUGIN_DIR64"
+
+    if cp -a "$PLUGIN_DIR" "$PLUGIN_DIR64"; then
+        echo "64-bit copy installed"
+    else
+        echo "Warning: 64-bit copy failed"
+    fi
+fi
+
+cd /
+
+rm -rf "$TMPPATH"
+
+sync
+
+echo "========================================"
+echo "EmilPanelPro INSTALLED SUCCESSFULLY!"
+echo "========================================"
+echo "Plugin:     $PLUGIN_NAME"
+echo "System:     $IMAGE_TYPE"
+echo "Python:     $PYTHON"
+echo "Version:    $PYTHON_VERSION"
+echo "Interpreter: $PYTHON_CMD"
+echo "Path:       $PLUGIN_DIR"
+
+if [ -d "$PLUGIN_DIR64" ]; then
+    echo "64-bit Path: $PLUGIN_DIR64"
+fi
+
+echo "========================================"
+
+echo "Restarting Enigma2 in 3 seconds..."
+sleep 3
+
+if [ "$IMAGE_TYPE" = "DreamOS" ] && command -v systemctl >/dev/null 2>&1; then
+    systemctl restart enigma2
+elif command -v init >/dev/null 2>&1; then
+    echo "Restarting using init..."
+    init 4
+    sleep 2
+    init 3
+else
+    echo "Restarting using killall..."
+    killall -9 enigma2 2>/dev/null || true
+fi
+
+exit 0
+
